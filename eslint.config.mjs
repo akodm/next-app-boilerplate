@@ -24,7 +24,7 @@ export default defineConfig(
   tseslint.configs.stylistic,
   pluginReact.configs.flat.recommended,
   pluginReact.configs.flat['jsx-runtime'],
-  reactHooks.configs['recommended-latest'],
+  reactHooks.configs.flat['recommended-latest'],
   jsxa11y.flatConfigs.recommended,
   eslintConfigPrettier,
   {
